@@ -1,2 +1,2 @@
 ﻿# Mongnis_Cake_Shop
-https://cakeshopmongin.netlify.app/products
+https://cakeshopmongin.netlify.app/
